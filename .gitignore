@@ -1,0 +1,6 @@
+# Ignore Streamlit local secrets configuration
+.streamlit/secrets.toml
+
+# Ignore Python cache folders
+__pycache__/
+*.pyc
